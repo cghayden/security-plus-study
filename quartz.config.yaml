@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: Quartz 5
+  pageTitle: Security+ Study
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
@@ -76,6 +76,8 @@ plugins:
     order: 30
   - source: github:quartz-community/github-flavored-markdown
     enabled: true
+    options:
+      linkHeadings: false
     order: 40
   - source: github:quartz-community/table-of-contents
     enabled: true
@@ -158,7 +160,7 @@ plugins:
       position: left
       priority: 50
   - source: github:quartz-community/graph
-    enabled: true
+    enabled: false
     layout:
       position: right
       priority: 10
@@ -181,7 +183,7 @@ plugins:
       position: beforeBody
       priority: 10
   - source: github:quartz-community/content-meta
-    enabled: true
+    enabled: false
     layout:
       position: beforeBody
       priority: 20
@@ -264,12 +266,12 @@ plugins:
       subdir: plugin
     enabled: true
     options:
-      theme: soothe
+      theme: cobalt-peacock
   - source: github:quartz-community/obsidian-plugin-excalidraw
     enabled: true
     options:
       enableInteraction: true
-      darkMode: auto
+      darkMode: true
       exportPadding: 20
     order: 50
 layout:

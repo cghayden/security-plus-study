@@ -1,3 +1,59 @@
 @use "./variables.scss" as *;
 
 // put your custom CSS here!
+
+body a.internal-link {
+	background-color: transparent;
+}
+
+
+ .page > div#quartz-body div.sidebar {
+    background-color: var(--background-secondary);
+    color: rgb(218, 218, 218);
+  }
+
+// sidebar background and text colorfor cobalt-peacock
+
+  body[data-slug] div#quartz-root.page,
+  .page > div#quartz-body div.sidebar.left,
+  .page > div#quartz-body div.sidebar.left:has(.explorer),
+  .page > div#quartz-body div.sidebar.left .explorer .explorer-content {
+    background-color: var(--background-secondary);
+    color: rgb(218, 218, 218);
+  }
+
+  .page > div#quartz-body div.sidebar.right {
+    background-color: var(--background-secondary);
+    color: rgb(218, 218, 218);
+    border-left: 0px rgb(1, 14, 26);
+  }
+
+// font size of left sidebar items
+  a.nav-file-title.tree-item-self {
+    font-size: 13px;
+}
+
+.theme-dark {
+    --bold-color: #c7ef5b;
+  	--italic-color: #ff9d00;
+}
+
+.center {
+font-size: 15px;
+}
+
+.folder-container div>a {
+    font-weight: 500;
+}
+
+.explorer {
+    & ul.explorer-ul li {
+        a {
+            font-size: 15px; 
+        }
+    }
+}
+
+.toc-content {
+    opacity: 0.7;
+}
