@@ -1,0 +1,1 @@
+Identity Provider: the system that authenticates a user in SSO, [[SAML]]

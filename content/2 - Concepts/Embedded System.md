@@ -1,0 +1,1 @@
+An embedded system performs one or a few dedicated functions, within a larger mechanical or electrical system. Often with real-time computing constraints. Considerations such as real-time response, reliability, power consumption, and resilience to environmental conditions make embedded systems a suitable choice for a drones.

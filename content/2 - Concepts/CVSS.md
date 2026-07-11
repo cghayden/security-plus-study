@@ -1,0 +1,2 @@
+**Common Vulnerability Scoring System** (CVSS) 
+is the product of the Forum of Incident Response and Security Teams, and its metrics generate a score from 0 to 10 based on vulnerability characteristics.

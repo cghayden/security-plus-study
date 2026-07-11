@@ -1,0 +1,2 @@
+Common Vulnerabilities and Exposures (CVE) 
+is a dictionary of vulnerabilities in published operating systems and applications software and provides the principal input for [[NIST]]'s National Vulnerability Database.

@@ -1,0 +1,1 @@
+Resilience refers to the capacity of a system to readily adapt and recover from adverse or harmful conditions. It extends beyond mere availability or recovery, encompassing the capability to function under sub-optimal conditions and to rebound from failure.

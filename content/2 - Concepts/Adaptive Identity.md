@@ -1,0 +1,1 @@
+dynamically adjusting user access rights based on various factors, such as user behavior, to maintain security and mitigate risk.

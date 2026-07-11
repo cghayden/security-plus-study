@@ -1,0 +1,3 @@
+ - 
+ - 
+ - the sensitive aspects of the data are not a requirement, such as testing or statistical analysis. The dataset's utility stays the same while the sensitive information gains protection.

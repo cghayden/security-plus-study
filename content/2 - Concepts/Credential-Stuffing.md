@@ -1,0 +1,3 @@
+In a credential-stuffing attack, attackers employ usernames and passwords leaked from other breaches and try them on different websites, banking on the fact that many users reuse their passwords across multiple sites.
+
+"The IT department at a large corporation notices multiple unsuccessful login attempts on many different accounts belonging to one user in a short time frame, resulting in account lockout. The attempts involved using various combinations of the user's personally identifiable information as possible passwords. What type of password attack is MOST likely occurring in this situation?"
